@@ -1,3 +1,3 @@
-# hi, i'm marten
+# hi there
 
-[personal Website](https://martenw.com)
+[more here](https://martenw.com)
